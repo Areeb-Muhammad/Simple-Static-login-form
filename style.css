@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+.main{
+    height: 500px;
+    width: 500px;
+    background: linear-gradient(rgb(143, 199, 167),rgb(2, 250, 14)) ;
+    margin: 40px auto;
+    border-radius: 40px;
+}
+
+.heading{
+    font-family: "Funnel Sans", sans-serif;
+    padding-left: 96px;
+    padding-top: 50px;
+    color: rgb(12, 110, 25);
+    font-size: 45px;
+    position: relative;
+    top: 30px;
+    left: 7px;
+    
+}
+
+.i1{
+    padding-left: 120px;
+    padding-top: 30px;
+    border-radius: 15px;
+    margin-left: 110px;
+    margin-top: 40px;
+    border: 0px;
+    
+}
+
+
+input:focus{
+    outline: none;
+  
+}
+
+.btn{
+    background: linear-gradient(rgb(143, 199, 167),rgb(2, 250, 14)) ;
+    height: 40px;
+    width: 120px;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    margin-left: 190px;
+    position: relative;
+    top: 10px;
+    left: 13px;
+    font-weight: bolder;
+    outline: blue;
+    font-family: "Funnel Sans", sans-serif;
+    font-size: 15px;
+    border: 2px solid rgb(3, 153, 28);
+    transition: 0.3s ease;
+   
+    
+    
+
+}
+
+
+
+
+.link1{
+    text-decoration: none;
+    position: relative;
+    top: 10px;
+    left: 222px;
+    color: rgb(12, 110, 25);
+    font-family: "Funnel Sans", sans-serif;
+    font-weight: bolder;
+}
+
+.link2{
+    text-decoration: none;
+    position: relative;
+    top: 10px;
+    left: 197px;
+    color: azure;
+    color: rgb(12, 110, 25);
+    font-family: "Funnel Sans", sans-serif;
+    font-weight: bolder;
+   
+
+}
+
